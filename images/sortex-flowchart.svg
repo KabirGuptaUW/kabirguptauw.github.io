@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 860" role="img">
+<title>Sortex control program flowchart</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16181a"/></marker></defs>
+<style>text{font:600 15px Archivo,Arial,sans-serif;text-anchor:middle;fill:#16181a}.s{font-weight:400;fill:#5a6066}.b{fill:#eceeef;stroke:#16181a;stroke-width:1.5}.d{fill:#fff;stroke:#c8390a;stroke-width:2}.l{fill:none;stroke:#16181a;stroke-width:1.6;marker-end:url(#a)}.e{fill:#16181a}.w{fill:#fff}</style>
+<rect width="1080" height="860" fill="#fff"/>
+<rect class="e" x="80" y="20" width="140" height="48" rx="24"/><text class="w" x="150" y="50">Start</text>
+<rect x='55' y='104' width='190' height='60' class='b'/><text x='150' y='140'>Show welcome message</text>
+<rect x='55' y='204' width='190' height='60' class='b'/><text x='150' y='240'>Wait for Touch LED</text>
+<path class='d' d='M150 294 L250 360 L150 426 L50 360 Z'/><text x='150' y='348'>Touch LED</text><text x='150' y='366'>pressed and</text><text x='150' y='384'>released?</text>
+<path class='d' d='M430 276 L530 360 L430 444 L330 360 Z'/><text x='430' y='348'>Not stopped,</text><text x='430' y='366'>chips in feeder,</text><text x='430' y='384'>no jam?</text>
+<path class='d' d='M700 298 L800 360 L700 422 L600 360 Z'/><text x='700' y='366'>Sees red?</text>
+<path class='d' d='M700 458 L800 520 L700 582 L600 520 Z'/><text x='700' y='526'>Sees green?</text>
+<path class='d' d='M700 618 L800 680 L700 742 L600 680 Z'/><text x='700' y='686'>Sees blue?</text>
+<rect x='845' y='330' width='170' height='60' class='b'/><text x='930' y='366'>Sort red chip</text>
+<rect x='845' y='490' width='170' height='60' class='b'/><text x='930' y='526'>Sort green chip</text>
+<rect x='845' y='650' width='170' height='60' class='b'/><text x='930' y='686'>Sort blue chip</text>
+<rect x='590' y='780' width='220' height='60' class='b'/><text x='700' y='806'>Show error,</text><text x='700' y='826'>wait 60 seconds</text>
+<path class='d' d='M430 478 L530 540 L430 602 L330 540 Z'/><text x='430' y='546'>Jam detected?</text>
+<rect x='55' y='510' width='190' height='60' class='b'/><text x='150' y='536'>Show chip totals,</text><text x='150' y='556'>wait 30 seconds</text>
+<rect x='335' y='660' width='190' height='60' class='b'/><text x='430' y='696'>End program</text>
+<rect class="e" x="360" y="780" width="140" height="48" rx="24"/><text class="w" x="430" y="810">End</text>
+<path class='l' d='M150 68V102'/><path class='l' d='M150 164V202'/><path class='l' d='M150 264V292'/>
+<path class='l' d='M50 360H24V234H53'/><text x='38' y='382' class='s'>No</text>
+<path class='l' d='M250 360H328'/><text x='288' y='350' class='s'>Yes</text>
+<path class='l' d='M530 360H598'/><text x='564' y='350' class='s'>Yes</text>
+<path class='l' d='M800 360H843'/><text x='820' y='350' class='s'>Yes</text>
+<path class='l' d='M800 520H843'/><text x='820' y='510' class='s'>Yes</text>
+<path class='l' d='M800 680H843'/><text x='820' y='670' class='s'>Yes</text>
+<path class='l' d='M700 422V456'/><text x='720' y='444' class='s'>No</text>
+<path class='l' d='M700 582V616'/><text x='720' y='604' class='s'>No</text>
+<path class='l' d='M700 742V778'/><text x='720' y='766' class='s'>No</text>
+<path class='l' d='M590 810H566V400H634'/>
+<path class='l' d='M1015 680H1050V220H430V274'/><path d="M1015 360H1050M1015 520H1050" stroke="#16181a" stroke-width="1.6"/>
+<text x='740' y='210' class='s'>Next chip</text>
+<path class='l' d='M430 444V476'/><text x='450' y='464' class='s'>No</text>
+<path class='l' d='M330 540H247'/><text x='290' y='530' class='s'>No</text>
+<path class='l' d='M430 602V658'/><text x='452' y='634' class='s'>Yes</text>
+<path class='l' d='M150 570V690H333'/><path class='l' d='M430 720V778'/>
+</svg>
