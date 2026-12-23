@@ -297,7 +297,7 @@ window.SITE = {
       place: "All Star Martial Arts World",
       link: "",
       date: "April 2022 to September 2025",
-      text: "I taught Taekwondo, Muay Thai and boxing to classes of up to 40, from 3-year-olds up, including students with autism. The academy grew to over 450 students.",
+      text: "I taught Taekwondo, Muay Thai and boxing to classes of up to 40, from 3-year-olds up, specializing in kids with neurodivergence. The academy grew to over 450 students.",
       points: [
         "Three years of reading a room, adapting on the spot and keeping a group moving together."
       ]
